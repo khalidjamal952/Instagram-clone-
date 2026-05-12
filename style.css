@@ -1,0 +1,223 @@
+@import url("https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Guides:wght@400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: black;
+  color: #ffffff;
+}
+
+/* ===instagram== */
+.instagram {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+
+}
+
+/* ===left_bar=== */
+.left_bar {
+  width: 15%;
+  height: 100vh;
+  border-right: 2px solid #504949;
+position: fixed;
+  top: 0px; 
+  /* left: 0px; */
+}
+
+/* ===icons== */
+.left_bar .items {
+  /* padding: 27px; */
+  display: flex;
+  text-align: center;
+  align-items: center;
+  padding: 19px;
+  font-size: 16px;
+  margin: 6px;
+}
+
+/* ===logo=== */
+
+.left_bar #logo {
+  font-family: "Lobster", cursive;
+  font-size: 29px;
+}
+
+.left_bar .items .material-symbols-outlined {
+  font-size: 30px;
+  /* padding: 5px; */
+  margin-right: 12px;
+}
+
+/* ===post_section=== */
+
+.post_section {
+  width: 80%;
+  height: 100vh;
+margin-left: 140px;
+  /* background-color: pink; */
+
+ 
+}
+
+.post_section .story{
+
+}
+/* ===story=== */
+.post_section .story .items {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 10px;
+  font-size: 12px;
+  font-weight: 200;
+margin-left: 40px;
+}
+
+/* ==profie==--- */
+.post_section .story .items .profie {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  flex-direction: column;
+  /* margin: auto; */
+
+}
+
+.post_section .story .items .profie p {
+  text-align: center;
+  font-size: 13px;
+}
+.post_section .story .items .profie .img {
+  border-radius: 50%;
+  display: inline-block; /*isse div inline block ho jayega*/
+  margin: 10px;
+  padding: 3px;
+  cursor: pointer;
+  background-image: conic-gradient(
+    #feda75,
+    #fa7e1e,
+    #d62976,
+    #962fbf,
+    #4f5fbf,
+    #feda75
+  );
+}
+
+.post_section .story .items .profie .img img {
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  padding: 3px;
+}
+
+.post_section .mainpost {
+  height: 75vh;
+  width: 70%;
+  margin: auto;
+}
+
+.post_section .mainpost .profile {
+  margin: 10px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+}
+
+.post_section .mainpost .profile img {
+  height: 70px;
+  width: 70px;
+  border-radius: 50%;
+  background-image: conic-gradient(
+    #feda75,
+    #fa7e1e,
+    #d62976,
+    #962fbf,
+    #4f5fbf,
+    #feda75
+  );
+  padding: 3px;
+}
+
+.post_section .mainpost .profile h3 {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.post_section .mainpost .profile span {
+  font-size: 24px;
+}
+.post_section .mainpost .img img {
+  width: 100%;
+  height: 100%;
+  margin: 10px;
+  border-radius: 12px;
+  box-shadow: 0px 3px 15px rgba(117, 119, 234, 0.5);
+  cursor: pointer;
+}
+
+.post_section .mainpost .engagement .left {
+  display: flex;
+  margin: 20px;
+}
+.post_section .mainpost .engagement {
+  display: flex;
+  justify-content: space-between;
+  /* padding: 4px; */
+}
+
+.post_section .mainpost .engagement .material-symbols-outlined {
+  padding: 10px;
+  cursor: pointer;
+}
+
+/* ==suggestion_section=== */
+.suggestion_section {
+  width: 15%;
+  /* background-color: aqua; */
+border-left: 4px solid gray;
+  height: 100vh;
+  position: fixed;
+  top: 0px;
+  right: 0px;
+
+
+}
+.suggestion_section .suggestion .text{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.suggestion_section .suggestion .text h3{
+ padding: 3px;
+ font-size: 23px;
+} 
+.suggestion_section .suggestion .text p{
+  font-size: 25px;
+  margin-right: 20px;
+}
+.suggestion_section .suggestion .profile img{
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-image: conic-gradient(
+    #feda75,
+    #fa7e1e,
+    #d62976,
+    #962fbf,
+    #4f5fbf,
+    #feda75
+  );
+  padding: 3px;
+margin-top: 20px;
+margin-left: 20px;
+
+}
+
+
+
